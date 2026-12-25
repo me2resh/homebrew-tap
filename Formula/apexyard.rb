@@ -1,8 +1,8 @@
 class Apexyard < Formula
   desc "Create and manage ApexYard ops repositories"
   homepage "https://github.com/me2resh/apexyard"
-  url "https://github.com/me2resh/apexyard/releases/download/v6.1.0/apexyard-v6.1.0.tar.gz"
-  sha256 "169973dc6ee49804dd4aaa6271febbf71c312593f1f954422d1d642d6143a78f"
+  url "https://github.com/me2resh/apexyard/releases/download/v6.2.0/apexyard-v6.2.0.tar.gz"
+  sha256 "c19bbba61312767e4b95d73d63dc18ea536c523e2c17fac244fbb09d93924a9f"
   license "MIT"
 
   depends_on "gh"
